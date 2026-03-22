@@ -1,0 +1,33 @@
+/* Configuración general para las cajas */
+div {
+    border: 2px solid #ccc;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* 1. Estilo Serif (Elegancia y formalidad) [cite: 65] */
+.caja-serif {
+    font-family: "Times New Roman", Georgia, serif; /* Fuentes de reserva [cite: 73, 101] */
+    background-color: #b9e201;
+    color: rgb(63, 14, 14); /* Color de texto [cite: 30] */
+    text-align: left;
+}
+
+/* 2. Estilo Sans-serif (Moderno y limpio) [cite: 66] */
+.caja-sans {
+    font-family: Arial, Helvetica, sans-serif; /* Fuentes seguras [cite: 95, 97] */
+    background-color: #0f30eb;
+    color: rgb(194, 168, 255);
+    font-size: 18px; /* Tamaño de fuente [cite: 129] */
+    text-align: center; /* Alineación centrada  */
+}
+
+/* 3. Estilo Monospace (Aspecto mecánico) [cite: 67] */
+.caja-mono {
+    font-family: "Courier New", Courier, monospace; /* Fuente de ancho fijo [cite: 103] */
+    background-color: #d40000;
+    color: rgb(255, 204, 204);
+    font-weight: bold; /* Peso de la fuente en negrita [cite: 127] */
+    letter-spacing: 2px; /* Espaciado entre letras [cite: 36] */
+}
